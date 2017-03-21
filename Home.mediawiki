@@ -4,7 +4,7 @@
 PMMP-installer is Perfect PocketMine-MP src & PHP7 install solution.You can get PocketMine-MP server,faster,better,and stronger!
 
 ##How to use
-1,Download zip from [https://github.com/OkinJapan/PMMP-installer/releases](https://github.com/OkinJapan/PMMP-installer/releases) .
+1,Download zip from [https://github.com/OkinJapan/PMMP-installer/releases] .
 
 2,Unzip it.
 
